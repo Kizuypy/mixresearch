@@ -1,0 +1,13 @@
+# MixResearch Agent - Dependências Python
+
+# Cliente oficial da Anthropic API
+anthropic>=0.105.0
+
+# Carregamento de variáveis de ambiente
+python-dotenv>=1.0.0
+
+# Busca web (para passo_07)
+duckduckgo-search>=7.0.0
+
+# Processamento de imagens (para passo_12)
+Pillow>=10.0.0
